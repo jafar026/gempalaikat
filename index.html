@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gempala Ikat</title>
+    <meta name="description"
+        content="Gempala Ikat adalah ekstrakurikuler petualangan alam bebas yang mencetak generasi tangguh, mandiri, dan berjiwa petualang sejati." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/jpeg" href="assets/LOGO%20GI.JPG?v=2" />
+    <script>
+        if (localStorage.getItem('gi-theme') === 'light') {
+            document.documentElement.setAttribute('data-theme', 'light');
+        }
+    </script>
+</head>
+
+<body>
+    <!-- ══════════════ NAV ══════════════ -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a class="nav-brand" href="index.html">
+                <img src="assets/LOGO GI.JPG" alt="Logo Gempala Ikat" class="nav-logo" />
+                <span>Gempala Ikat</span>
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="sejarah.html" class="nav-link">Sejarah</a></li>
+                <li><a href="artikel.html" class="nav-link">Blog & Artikel</a></li>
+                <li><a href="anggota.html" class="nav-link">Anggota</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" aria-label="Toggle Theme">
+                        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="4" />
+                            <path d="M12 2v2" />
+                            <path d="M12 20v2" />
+                            <path d="m4.93 4.93 1.41 1.41" />
+                            <path d="m17.66 17.66 1.41 1.41" />
+                            <path d="M2 12h2" />
+                            <path d="M20 12h2" />
+                            <path d="m6.34 17.66-1.41 1.41" />
+                            <path d="m19.07 4.93-1.41 1.41" />
+                        </svg>
+                        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                        </svg>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ══════════════ HERO ══════════════ -->
+    <section id="home" class="hero">
+        <img src="assets/bghome.JPG" alt="Gempala Ikat Adventure" class="hero-bg" />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>Selamat Datang
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-title-line">Gempala</span>
+                <em class="hero-title-accent">Ikat</em>
+            </h1>
+            <p class="hero-sub">
+                Gempala Ikat adalah ekstrakurikuler pecinta alam yang berada di bawah naungan SMA Kartika XIX-1 Bandung,
+                yang sudah berdiri sejak tanggal 17 Agustus 1990, kegiatan kami di antaranya diklatsar, masa bimbingan,
+                dan pengembaraan.
+            </p>
+            <div class="hero-actions">
+                <a href="sejarah.html" class="btn btn-primary">Kenali Kami</a>
+                <a href="contact.html" class="btn btn-ghost">Bergabung Sekarang</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><span class="stat-num">1990</span><span class="stat-label">Berdiri</span></div>
+                <div class="stat-divider"></div>
+                <div class="stat"><span class="stat-num">400</span><span class="stat-label">Anggota</span></div>
+                <div class="stat-divider"></div>
+                <div class="stat"><span class="stat-num">20</span><span class="stat-label">Ekspedisi</span></div>
+            </div>
+        </div>
+        <a href="sejarah.html" class="scroll-down" aria-label="Next Feature"></a>
+    </section>
+
+    <!-- ══════════════ FOOTER ══════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <img src="assets/LOGO GI.JPG" alt="Gempala Ikat" class="footer-logo" />
+                    <div>
+                        <strong>Gempala Ikat</strong>
+                        <span>Gerakan Muda Pecinta Alam</span>
+                    </div>
+                </div>
+                <div class="footer-social-icons">
+                    <a href="https://www.youtube.com/@gempalaikat3534" target="_blank" rel="noopener noreferrer"
+                        aria-label="YouTube">
+                        <img src="assets/youtube (1).png" alt="YouTube" class="footer-social-img" />
+                    </a>
+                    <a href="https://www.instagram.com/gempalaikat?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                        target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <img src="assets/instagram (1).png" alt="Instagram" class="footer-social-img" />
+                    </a>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="sejarah.html">Sejarah</a>
+                    <a href="artikel.html">Blog & Artikel</a>
+                    <a href="anggota.html">Anggota</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <p class="footer-copy">© 2026 Gempala Ikat. Dibuat Oleh Anggota Jafar Shidiq.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

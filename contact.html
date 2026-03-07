@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Gempala Ikat</title>
+    <meta name="description"
+        content="Hubungi Gempala Ikat SMA KARTIKA XIX-1 BANDUNG untuk pendaftaran atau informasi lebih lanjut." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/jpeg" href="assets/LOGO%20GI.JPG?v=2" />
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script>
+        if (localStorage.getItem('gi-theme') === 'light') {
+            document.documentElement.setAttribute('data-theme', 'light');
+        }
+    </script>
+</head>
+
+<body>
+    <!-- ══════════════ NAV ══════════════ -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a class="nav-brand" href="index.html">
+                <img src="assets/LOGO GI.JPG" alt="Logo Gempala Ikat" class="nav-logo" />
+                <span>Gempala Ikat</span>
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="sejarah.html" class="nav-link">Sejarah</a></li>
+                <li><a href="artikel.html" class="nav-link">Blog & Artikel</a></li>
+                <li><a href="anggota.html" class="nav-link">Anggota</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" aria-label="Toggle Theme">
+                        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="4" />
+                            <path d="M12 2v2" />
+                            <path d="M12 20v2" />
+                            <path d="m4.93 4.93 1.41 1.41" />
+                            <path d="m17.66 17.66 1.41 1.41" />
+                            <path d="M2 12h2" />
+                            <path d="M20 12h2" />
+                            <path d="m6.34 17.66-1.41 1.41" />
+                            <path d="m19.07 4.93-1.41 1.41" />
+                        </svg>
+                        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                        </svg>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ══════════════ CONTACT ══════════════ -->
+    <section id="contact" class="section contact" style="padding-top: 150px;">
+        <div class="section-bg-img" style="background-image:url('assets/bgcontact.JPG')">
+        </div>
+        <div class="section-bg-overlay"></div>
+        <a href="index.html" class="scroll-down" aria-label="Back to Home"></a>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Hubungi Kami</span>
+                <h2 class="section-title">Mulai Petualanganmu <em>Bersama Kami</em></h2>
+            </div>
+            <div class="contact-grid" id="contact-grid">
+                <div class="contact-info">
+                    <h3>Informasi Kontak</h3>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <img src="assets/location.png" alt="Lokasi" class="contact-item-img" />
+                            </div>
+                            <div>
+                                <strong>Alamat Sekretariat</strong>
+                                <span>Gempala Ikat<br />Jalan Taman Pramuka No. 165<br />SMA KARTIKA XIX-1
+                                    BANDUNG</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <img src="assets/whatsapp (1).png" alt="WhatsApp" class="contact-item-img" />
+                            </div>
+                            <div>
+                                <strong>WhatsApp</strong>
+                                <span>+62 8956-1137-8900</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <img src="assets/email.png" alt="Email" class="contact-item-img" />
+                            </div>
+                            <div>
+                                <strong>Email</strong>
+                                <span>gempalaikat281094@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <img src="assets/instagram (1).png" alt="Instagram" class="contact-item-img" />
+                            </div>
+                            <div>
+                                <strong>Instagram</strong>
+                                <span>@gempalaikat</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="follow-us">
+                        <h3>Ikuti Kami</h3>
+                        <div class="social-icons-row">
+                            <a href="https://www.youtube.com/@gempalaikat3534" target="_blank" rel="noopener noreferrer"
+                                aria-label="YouTube">
+                                <img src="assets/youtube (1).png" alt="YouTube" class="social-icon-img" />
+                            </a>
+                            <a href="https://www.instagram.com/gempalaikat?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                                target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                                <img src="assets/instagram (1).png" alt="Instagram" class="social-icon-img" />
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <h3>Kirim Pesan</h3>
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama" name="nama" placeholder="Nama kamu..." required />
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="email@gmail.com" required
+                            pattern=".+@gmail\.com" title="Harus menggunakan email @gmail.com" />
+                    </div>
+                    <div class="form-group">
+                        <label for="subjek">Keperluan</label>
+                        <select id="subjek" name="subjek" required>
+                            <option value="">Pilih keperluan...</option>
+                            <option value="Pendaftaran Anggota Baru">Pendaftaran Anggota Baru</option>
+                            <option value="Informasi Kegiatan">Informasi Kegiatan</option>
+                            <option value="Kerjasama / Kolaborasi">Kerjasama / Kolaborasi</option>
+                            <option value="Lainnya">Lainnya</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="pesan">Pesan</label>
+                        <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesanmu di sini..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                        <span>Kirim Pesan</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z" />
+                        </svg>
+                    </button>
+                    <div class="form-success" id="formSuccess">
+                        ✅ Pesan berhasil dikirim! Kami akan segera menghubungimu.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════ FOOTER ══════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <img src="assets/LOGO GI.JPG" alt="Gempala Ikat" class="footer-logo" />
+                    <div>
+                        <strong>Gempala Ikat</strong>
+                        <span>Gerakan Muda Pecinta Alam</span>
+                    </div>
+                </div>
+                <div class="footer-social-icons">
+                    <a href="https://www.youtube.com/@gempalaikat3534" target="_blank" rel="noopener noreferrer"
+                        aria-label="YouTube">
+                        <img src="assets/youtube (1).png" alt="YouTube" class="footer-social-img" />
+                    </a>
+                    <a href="https://www.instagram.com/gempalaikat?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                        target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <img src="assets/instagram (1).png" alt="Instagram" class="footer-social-img" />
+                    </a>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="sejarah.html">Sejarah</a>
+                    <a href="artikel.html">Blog & Artikel</a>
+                    <a href="anggota.html">Anggota</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <p class="footer-copy">© 2026 Gempala Ikat. Dibuat Oleh Anggota Jafar Shidiq.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

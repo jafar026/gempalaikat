@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anggota - Gempala Ikat</title>
+    <meta name="description" content="Kepengurusan Gempala Ikat SMA KARTIKA XIX-1 BANDUNG periode 2024/2025." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/jpeg" href="assets/LOGO%20GI.JPG?v=2" />
+    <script>
+        if (localStorage.getItem('gi-theme') === 'light') {
+            document.documentElement.setAttribute('data-theme', 'light');
+        }
+    </script>
+</head>
+
+<body>
+    <!-- ══════════════ NAV ══════════════ -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a class="nav-brand" href="index.html">
+                <img src="assets/LOGO GI.JPG" alt="Logo Gempala Ikat" class="nav-logo" />
+                <span>Gempala Ikat</span>
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="sejarah.html" class="nav-link">Sejarah</a></li>
+                <li><a href="artikel.html" class="nav-link">Blog & Artikel</a></li>
+                <li><a href="anggota.html" class="nav-link">Anggota</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" aria-label="Toggle Theme">
+                        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="4" />
+                            <path d="M12 2v2" />
+                            <path d="M12 20v2" />
+                            <path d="m4.93 4.93 1.41 1.41" />
+                            <path d="m17.66 17.66 1.41 1.41" />
+                            <path d="M2 12h2" />
+                            <path d="M20 12h2" />
+                            <path d="m6.34 17.66-1.41 1.41" />
+                            <path d="m19.07 4.93-1.41 1.41" />
+                        </svg>
+                        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                        </svg>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ══════════════ ANGGOTA ══════════════ -->
+    <section id="anggota" class="section anggota" style="padding-top: 150px;">
+        <div class="section-bg-img" style="background-image:url('assets/bgpengurus.JPG')">
+        </div>
+        <div class="section-bg-overlay"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Dewan Pengurus</span>
+                <h2 class="section-title">Dewan Pengurus <em>Aktif</em></h2>
+            </div>
+            <div class="anggota-grid" id="anggota-grid">
+                <!-- Ketua -->
+                <div class="anggota-card ketua">
+                    <div class="anggota-avatar">
+                        <img src="assets/bonar.jpeg" alt="Muhammad Bonar Ilham Angkasa" class="avatar-img"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;" />
+                        <div class="anggota-badge">Ketua</div>
+                    </div>
+                    <h3>Muhammad Bonar Ilham Angkasa</h3>
+                    <p>Ketua Dewan Pengurus</p>
+                    <p class="anggota-gen">GI.439.DN</p>
+                </div>
+                <!-- Sekretaris -->
+                <div class="anggota-card">
+                    <div class="anggota-avatar">
+                        <img src="assets/nilan.jpeg" alt="Ayutya Firlynilana Suniyantoro" class="avatar-img"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;" />
+                    </div>
+                    <h3>Ayutya Firlynilana Suniyantoro</h3>
+                    <p>Sekretaris Umum</p>
+                    <p class="anggota-gen">GI.437.DN</p>
+                </div>
+                <!-- Bendahara -->
+                <div class="anggota-card">
+                    <div class="anggota-avatar">
+                        <img src="assets/clarissa.jpeg" alt="Raden Clarissa Putri Kurniati" class="avatar-img"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;" />
+                    </div>
+                    <h3>Raden Clarissa Putri Kurniati</h3>
+                    <p>Bendahara Umum</p>
+                    <p class="anggota-gen">AM.006.DN</p>
+                </div>
+                <div class="anggota-card">
+                    <div class="anggota-avatar">
+                        <img src="assets/ziza.jpeg" alt="Ziza Pangestu" class="avatar-img"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;" />
+                    </div>
+                    <h3>Ziza Pangestu</h3>
+                    <p>Bendahara Umum</p>
+                    <p class="anggota-gen">AM.010.DN</p>
+                </div>
+                <!-- Bidang Diklat -->
+                <div class="anggota-card">
+                    <div class="anggota-avatar">
+                        <img src="assets/fatwa.jpeg" alt="Fatwa Renjana" class="avatar-img"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;" />
+                    </div>
+                    <h3>Fatwa Renjana</h3>
+                    <p>Bidang Diklat</p>
+                    <p class="anggota-gen">GI.436.DN</p>
+                </div>
+                <!-- Bidang Operasional -->
+                <div class="anggota-card">
+                    <div class="anggota-avatar">
+                        <img src="assets/dimas.jpeg" alt="Dimas Pratama Putra" class="avatar-img"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;" />
+                    </div>
+                    <h3>Dimas Pratama Putra</h3>
+                    <p>Bidang Operasional</p>
+                    <p class="anggota-gen">GI.438.DN</p>
+                </div>
+                <div class="anggota-card">
+                    <div class="anggota-avatar">
+                        <img src="assets/selisya.jpeg" alt="Selisya Oktavia Putri" class="avatar-img"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;" />
+                    </div>
+                    <h3>Selisya Oktavia Putri</h3>
+                    <p>Bidang Operasional</p>
+                    <p class="anggota-gen">AM.008.DN</p>
+                </div>
+                <!-- Penelitian & Pengembangan -->
+                <div class="anggota-card">
+                    <div class="anggota-avatar">
+                        <img src="assets/fachrul.jpeg" alt="Muhammad Fachrul" class="avatar-img"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;" />
+                    </div>
+                    <h3>Muhammad Fachrul</h3>
+                    <p>Penelitian & Pengembangan</p>
+                    <p class="anggota-gen">GI.440.DN</p>
+                </div>
+                <!-- Logistik -->
+                <div class="anggota-card">
+                    <div class="anggota-avatar">
+                        <img src="assets/reugene.jpeg" alt="Reugene Nofal Arasi" class="avatar-img"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;" />
+                    </div>
+                    <h3>Reugene Nofal Arasi</h3>
+                    <p>Logistik</p>
+                    <p class="anggota-gen">AM.007.DN</p>
+                </div>
+                <div class="anggota-card">
+                    <div class="anggota-avatar">
+                        <img src="assets/vlanella.jpg" alt="Vlanella Khumaira Ramadhani" class="avatar-img"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;" />
+                    </div>
+                    <h3>Vlanella Khumaira Ramadhani</h3>
+                    <p>Logistik</p>
+                    <p class="anggota-gen">AM.009.DN</p>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- ══════════════ DAFTAR ANGKATAN ══════════════ -->
+    <section class="angkatan-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Archive</span>
+                <h2 class="section-title">Daftar <em>Keanggotaan</em></h2>
+                <p>Berikut adalah Pendiri, Pembina dan Seluruh Anggota Gempala Ikat.</p>
+            </div>
+            <div class="anggota-list" id="angkatanList">
+                <!-- Generasi 1 - 36 akan dibuat secara otomatis melalui script.js -->
+            </div>
+            <div class="anggota-cta" style="margin-top: 56px; text-align: center;">
+                <p>Tertarik bergabung bersama kami?</p>
+                <a href="contact.html" class="btn btn-primary">Join Us</a>
+            </div>
+            <a href="contact.html" class="scroll-down" aria-label="Next Feature"
+                style="position: static; margin: 40px auto 0; transform: none; animation: bounce 2s infinite;"></a>
+        </div>
+    </section>
+
+    <!-- ══════════════ FOOTER ══════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <img src="assets/LOGO GI.JPG" alt="Gempala Ikat" class="footer-logo" />
+                    <div>
+                        <strong>Gempala Ikat</strong>
+                        <span>Gerakan Muda Pecinta Alam</span>
+                    </div>
+                </div>
+                <div class="footer-social-icons">
+                    <a href="https://www.youtube.com/@gempalaikat3534" target="_blank" rel="noopener noreferrer"
+                        aria-label="YouTube">
+                        <img src="assets/youtube (1).png" alt="YouTube" class="footer-social-img" />
+                    </a>
+                    <a href="https://www.instagram.com/gempalaikat?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                        target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <img src="assets/instagram (1).png" alt="Instagram" class="footer-social-img" />
+                    </a>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="sejarah.html">Sejarah</a>
+                    <a href="artikel.html">Blog & Artikel</a>
+                    <a href="anggota.html">Anggota</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <p class="footer-copy">© 2026 Gempala Ikat. Dibuat Oleh Anggota Jafar Shidiq.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Scripts -->
+    <script src="assets/data_anggota.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
